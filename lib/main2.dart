@@ -1,4 +1,4 @@
-void add(num1, num2) {
+/*void add(num1, num2) {
   num1 + num2;
 }
 
@@ -13,6 +13,7 @@ void addPositional({num1, num2}) {
 void demoPositional() {
   addPositional(num2: 5, num1: 3);
 }
+*/
 
 /*import 'package:flutter/material.dart';
 void main() {
