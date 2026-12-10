@@ -5,7 +5,7 @@ import 'package:first_app/styled_text.dart';
 //final endAlignment = Alignment.bottomRight;
 const startAlignment = Alignment.topLeft;
 const endAlignment = Alignment.bottomRight;
-/*
+
 class GradientContainer extends StatelessWidget {
   const GradientContainer(this.color1, this.color2, {super.key});
 
@@ -30,8 +30,9 @@ class GradientContainer extends StatelessWidget {
     );
   }
 }
-*/
 
+
+/*
 class GradientContainer extends StatelessWidget {
   const GradientContainer(this.colors, {super.key});
 
@@ -55,3 +56,4 @@ class GradientContainer extends StatelessWidget {
     );
   }
 }
+*/
